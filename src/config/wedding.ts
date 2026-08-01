@@ -1,7 +1,7 @@
 export const wedding = {
-  groom: 'Ebrahim',
+  groom: 'Ibrahim',
   bride: 'Menna',
-  coupleDisplay: 'Ebrahim & Menna',
+  coupleDisplay: 'Ibrahim & Menna',
 
 date: {
   full: 'Sunday, Aug 9',

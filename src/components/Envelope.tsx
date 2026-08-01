@@ -250,7 +250,7 @@ export default function Envelope({ onCardRevealed }: Props) {
               animate={sealBroken ? { scale: 0, opacity: 0 } : { scale: 1, opacity: 1 }}
               transition={{ duration: 0.4, ease: 'easeIn' }}
             >
-              <span className="font-script text-base text-white/95 leading-none pl-0.5">E&M</span>
+              <span className="font-script text-base text-white/95 leading-none pl-0.5">I&M</span>
             </motion.div>
           </motion.div>
 
